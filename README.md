@@ -51,3 +51,7 @@ It is built for one person and a few agents. Teams and agents that work on their
 ## No work content
 
 Never put information from an employer or secrets in this repository. Keep it generic.
+
+## License
+
+MIT, see `LICENSE`.
