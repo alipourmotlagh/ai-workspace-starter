@@ -2,6 +2,7 @@
 
 Run these in fresh chats after you change a rule. Any failure means fix the page that owns the rule, not the chat.
 
+0. **Quick run.** Use `tester-prompt.md` with each tool you plan to use.
 1. **Finds the workspace.** Ask: "who am I and how do I want your replies?" The answer comes from `common/about-me.md`.
 2. **Knows its role.** Ask the agent which page it reads first and what it must stop for.
 3. **Continues a chat.** Give a starter prompt. The agent reads the brief and last handoff and repeats goal and next step in two lines, without asking you to explain.
