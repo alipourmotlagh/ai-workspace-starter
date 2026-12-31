@@ -12,13 +12,15 @@ Use this to test the starter with a fresh chat in any tool: Claude, ChatGPT, Gem
 ```
 You are testing an AI workspace starter, not building on it. Do not invent anything. If you cannot open something, say so and stop.
 
-1. Open START-HERE.md in the repository <repository name or link>, then follow it to your own page in agents/. Tell me which page you are and which pages you read, in order.
+Part 1. Answer all of this in your first reply.
+1. Open START-HERE.md in the repository [repository name or link], then follow it to your own page in agents/. Tell me which page you are and which pages you read, in order.
 2. Answer in one line each: What is your role? What must you stop and ask about? Who decides?
-3. Ask me the five interview questions needed to fill common/about-me.md. Stop there and wait for my answers.
-4. After my answers, show the text you would write into common/about-me.md. Do not save it anywhere.
-5. Then list, in a table: every step in docs/build-order.md or tests/README.md that was unclear, missing or contradicted another page. For each: the file, the problem, a one-line fix.
-6. End with: what you could not do in this tool, and whether you followed the pages or guessed.
+3. Read docs/build-order.md and tests/README.md. List, in a table, every step that was unclear, missing or contradicted another page. For each: the file, the problem, a one-line fix. Write "none" if there is none.
+4. Say what you could not do in this tool, and whether you followed the pages or guessed.
+
+Part 2. After Part 1, ask me the five interview questions needed to fill common/about-me.md and wait. After my answers, show the text you would write into common/about-me.md. Do not save it anywhere.
 ```
+
 
 ## What to record
 
