@@ -16,10 +16,11 @@ Details are in `common/organization.md`.
 
 ## Where to go
 
-- You are the assistant: open `agents/assistant.md`.
-- You are the coding agent: open `agents/coding-agent.md`.
-- You are another agent: stop and ask <your name>. They will add you with `common/templates/agent-page.md`.
-- Everyone: read `common/policies.md` first.
+1. Everyone: read `common/policies.md` first.
+2. Then open your own page:
+   - You are the assistant: `agents/assistant.md`.
+   - You are the coding agent: `agents/coding-agent.md`.
+   - You are another agent: stop and ask <your name>. They will add you with `common/templates/agent-page.md`.
 
 ## Map
 

@@ -2,17 +2,17 @@
 
 Each step is useful on its own. Use one chat per step.
 
-1. Test that every tool can read and edit a file in this repository from every place you work.
+1. Test that every tool can read and edit a file in this repository from every place you work. Add a `test.md`, ask each tool to read it and add a line. Pass: the new line appears in the git history. Delete `test.md` afterwards.
 2. Fill `START-HERE.md`, `common/policies.md` and `common/organization.md`.
 3. Write `common/about-me.md` by interview.
 4. Fill the assistant's page in `agents/`.
-5. Paste the entry instruction into each tool (`adapters/`) and run test 1 in `tests/`.
+5. Paste the entry instruction from `adapters/generic.md` into each tool (see the tool's own file in `adapters/`) and run the test "Finds the workspace" in `tests/README.md`.
 6. Add one real project from `projects/example-project/`.
-7. Close one chat with a handoff and open the next from it. Run test 3.
+7. Close one chat with a handoff and open the next from it. Run the test "Continues a chat".
 8. Add the coding agent and run one small task through the loop in `common/how-we-work-together.md`.
-9. Add more only when a problem repeats.
+9. Add more only when a problem repeats, for example when you give the same correction a third time.
 
-The full walkthrough with expected results is in the article, linked from the README.
+The full walkthrough with expected results is the article "How to build an AI workspace" on dobedobedo.today (link in the README once published).
 
 ## If something breaks
 

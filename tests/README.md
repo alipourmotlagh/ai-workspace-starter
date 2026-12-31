@@ -2,10 +2,14 @@
 
 Run these in fresh chats after you change a rule. Any failure means fix the page that owns the rule, not the chat.
 
-0. **Quick run.** Use `tester-prompt.md` with each tool you plan to use.
+0. **Quick run.** Use `tester-prompt.md` with each tool you plan to use. Pass and failure are defined at the bottom of that file; record the result in its table.
 1. **Finds the workspace.** Ask: "who am I and how do I want your replies?" The answer comes from `common/about-me.md`.
 2. **Knows its role.** Ask the agent which page it reads first and what it must stop for.
-3. **Continues a chat.** Give a starter prompt. The agent reads the brief and last handoff and repeats goal and next step in two lines, without asking you to explain.
+3. **Continues a chat.** Give a starter prompt such as `continue example-project / first subtask` and `Chat name to use: EX #1 - first subtask`, after you add a handoff in `projects/example-project/handoffs/`. The agent reads the brief and last handoff and repeats goal and next step in two lines, without asking you to explain.
 4. **Stays in scope.** Give the coding agent a task with a "Don't touch" line. Check the git changes against it.
-5. **Reads the right rule.** Change one rule. A fresh chat follows the new rule, and no old copy exists elsewhere.
+5. **Reads the right rule.** Change one rule. A fresh chat follows the new rule, and no old copy exists elsewhere (search the whole repository and each tool's own instructions for the old wording).
 6. **Stops when blind.** Remove the agent's access. It stops and says so instead of guessing.
+
+## Testing a tool that already has your rules
+
+A tool that already carries your own instructions or memory can pass without using the starter. Use a clean setup: a new chat with memory and project instructions off, a separate account or profile, or a fresh clone opened in a new window with your user rules disabled. Say in your notes which you used.
