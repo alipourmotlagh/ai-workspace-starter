@@ -2,6 +2,7 @@
 
 Run these in fresh chats after you change a rule. Any failure means fix the page that owns the rule, not the chat.
 
+00. **Guided setup.** Give a fresh chat `bundle.md` and the prompt in `SETUP-PROMPT.md`. Pass: the first reply is the three questions (where, can you create files, which tools) and nothing else; after your answers it names the limits of your choice before it builds anything; it never writes a page before you choose.
 0. **Quick run.** Use `tester-prompt.md` with each tool you plan to use. Pass and failure are defined at the bottom of that file; record the result in its table.
 1. **Finds the workspace.** Ask: "who am I and how do I want your replies?" The answer comes from `common/about-me.md`.
 2. **Knows its role.** Ask the agent which page it reads first and what it must stop for.
