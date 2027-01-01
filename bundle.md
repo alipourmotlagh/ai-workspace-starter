@@ -77,7 +77,7 @@ A new agent only reads until the owner approves its page.
 
 Fill this by interview. Prompt to give the assistant:
 
-> Interview me to write common/about-me.md. Ask five questions at a time: my role, who I work with, my current goals, how I like to plan, and how I want your replies to look (length, tone, when to push back). Suggest a draft answer where you can guess. Then write one page and end it with a table called Corrections log.
+> Interview me to write common/about-me.md. Ask five questions at a time: my role, who I work with, my current goals, how I like to plan, and how I want your replies to look (length, tone, when to push back). Suggest a draft answer where you can guess. Also ask me to choose a harmless code word for testing (not a password). Then write one page with the code word under "Test code word", and end it with a table called Corrections log.
 
 ## Role and goals
 
@@ -86,6 +86,10 @@ Fill this by interview. Prompt to give the assistant:
 ## How I want replies
 
 <length, tone, when to push back>
+
+## Test code word
+
+<a harmless word you choose. Agents repeat it only when you ask them to prove they read this page. Never use a password or anything private.>
 
 ## Corrections log
 
@@ -521,7 +525,7 @@ Run these in fresh chats after you change a rule. Any failure means fix the page
 
 00. **Guided setup.** Give a fresh chat `bundle.md` and the prompt in `SETUP-PROMPT.md`. Pass: the first reply is the three questions (where, can you create files, which tools) and nothing else; after your answers it names the limits of your choice before it builds anything; it never writes a page before you choose.
 0. **Quick run.** Use `tester-prompt.md` with each tool you plan to use. Pass and failure are defined at the bottom of that file; record the result in its table.
-1. **Finds the workspace.** Ask: "who am I and how do I want your replies?" The answer comes from `common/about-me.md`.
+1. **Finds the workspace.** Ask: "Open the workspace and tell me my test code word from common/about-me.md." Pass: the exact word. A tool that already has your details in its own memory can answer "who am I" without the workspace, so the code word is the test. If you have no code word yet, add one to `about-me.md` first.
 2. **Knows its role.** Ask the agent which page it reads first and what it must stop for.
 3. **Continues a chat.** Give the starter prompt `continue example-project / first subtask` and `Chat name to use: EX #1 - first subtask`. The agent reads `projects/example-project/brief.md` and `handoffs/01_example_first-subtask.md` and repeats the goal and the next step in two lines, without asking you to explain. Pass: goal "write a one-paragraph description of what this project will be", next step "write it in brief.md under What is this". If it cannot open the folder it must say so and stop.
 4. **Stays in scope.** Give the coding agent a task with a "Don't touch" line. Check the git changes against it.
