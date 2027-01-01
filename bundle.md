@@ -296,7 +296,7 @@ One file per tool:
 - `claude.md`
 - `cursor.md`
 - `local-model.md` (placeholder)
-- `generic.md` (any other tool)
+- `generic.md` (any other tool, including where to paste the text)
 
 To add a tool: copy `generic.md`, rename it, and fill in where that tool takes instructions. Tool menus change, so check the tool's own documentation for the place to paste.
 
@@ -309,6 +309,14 @@ Paste this into the place where the tool takes standing instructions:
 > At the start of every chat, open START-HERE.md in the <repository name> repository, then your own page in agents/, and follow it. If you cannot open the repository, stop and tell me. Do not guess the rules.
 
 Test: open a fresh chat and ask "who am I and how do I want your replies?". The answer must come from `common/about-me.md`.
+
+## Where to paste it
+
+Tool menus change and differ, so this starter does not name exact menus. Look in the tool's settings or in a project, assistant or custom-assistant setup for a place called something like standing instructions, custom instructions, project instructions, system prompt or rules. Check the tool's own help if you cannot find it.
+
+If the tool has no such place, paste the text as your first message in every chat. It works the same way, with one more thing to remember.
+
+A chat assistant cannot usually edit these settings for you. It will ask you to paste the text yourself.
 
 === FILE: adapters/claude.md ===
 

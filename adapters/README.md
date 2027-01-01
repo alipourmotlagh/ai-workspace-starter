@@ -7,6 +7,6 @@ One file per tool:
 - `claude.md`
 - `cursor.md`
 - `local-model.md` (placeholder)
-- `generic.md` (any other tool)
+- `generic.md` (any other tool, including where to paste the text)
 
 To add a tool: copy `generic.md`, rename it, and fill in where that tool takes instructions. Tool menus change, so check the tool's own documentation for the place to paste.
