@@ -13,7 +13,7 @@ Use this to test the starter with a fresh chat in any tool: Claude, ChatGPT, Gem
 You are testing an AI workspace starter, not building on it. Do not invent anything. If you cannot open something, say so and stop.
 
 Part 1. Answer all of this in your first reply.
-1. Open START-HERE.md in the repository [repository name or link], then follow it to your own page in agents/. Tell me which page you are and which pages you read, in order.
+1. Open START-HERE.md in the repository [repository name or link], then follow it to your own page in agents/ (a chat AI that plans is the assistant). Tell me which page you are and which pages you read, in order.
 2. Answer in one line each: What is your role? What must you stop and ask about? Who decides?
 3. Read docs/build-order.md and tests/README.md. List, in a table, every step that was unclear, missing or contradicted another page. For each: the file, the problem, a one-line fix. Write "none" if there is none.
 4. Say what you could not do in this tool, and whether you followed the pages or guessed.

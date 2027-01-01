@@ -2,9 +2,11 @@
 
 Paste this into the place where the tool takes standing instructions:
 
-> At the start of every chat, open START-HERE.md in the <repository name> repository, then your own page in agents/, and follow it. If you cannot open the repository, stop and tell me. Do not guess the rules.
+> At the start of every chat, open START-HERE.md in <where your workspace is: folder path, Notion page link, or repository name> and follow it. If you cannot open the workspace, stop and tell me. Do not guess the rules.
 
-Test: open a fresh chat and ask "who am I and how do I want your replies?". The answer must come from `common/about-me.md`.
+START-HERE.md sends the agent to its own page. A chat AI that plans is the assistant (`agents/assistant.md`). An AI that writes code is the coding agent (`agents/coding-agent.md`).
+
+Test: open a fresh chat and ask "Follow your instructions, then tell me my test code word." See `tests/README.md`.
 
 ## Where to paste it
 

@@ -1,5 +1,7 @@
 # Handoff: EX #1 - first subtask
 
+> EXAMPLE ONLY. Replace or delete with the example project.
+
 Chat: 01_example_first-subtask · Status: Open (example, delete when you add a real project) · Builds on: none
 
 ## Goal

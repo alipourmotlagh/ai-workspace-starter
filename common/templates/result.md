@@ -2,7 +2,7 @@
 
 ## What changed
 
-## Raw git output
+## Raw git output (of the code repository)
 
 ## Done when, line by line
 

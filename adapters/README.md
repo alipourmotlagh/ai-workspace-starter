@@ -1,6 +1,6 @@
 # adapters
 
-Each tool holds one short entry instruction that sends the agent to this repository. The rules stay in `common/`, so changing a rule never means pasting into a tool again.
+Each tool holds one short entry instruction that sends the agent to your workspace. The rules stay in `common/`, so changing a rule never means pasting into a tool again.
 
 One file per tool:
 

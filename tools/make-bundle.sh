@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 out=bundle.md
 files=(
-  START-HERE.md AGENTS.md
+  GUIDE.md START-HERE.md AGENTS.md
   common/policies.md common/organization.md common/about-me.md
   common/chat-handoffs.md common/how-we-work-together.md
   common/decisions.md common/proposed-changes.md
@@ -17,7 +17,7 @@ files=(
   projects/README.md projects/example-project/brief.md
   projects/example-project/decisions-log.md
   projects/example-project/handoffs/01_example_first-subtask.md
-  docs/build-order.md tests/README.md
+  docs/build-order.md tests/README.md tests/tester-prompt.md
 )
 {
   echo "# AI workspace starter: bundle"
