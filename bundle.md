@@ -359,7 +359,7 @@ Plain text files in a folder, for example `ai-workspace/`, with the same sub-fol
 
 ## How to set it up
 
-1. Create the folder and decide a path you will not move.
+1. Create the folder and decide a path you will not move. Tell your AI the path and whether the folder is backed up or uses git.
 2. Put the pages in it. If your AI cannot create files, it gives you each page in turn and you save it with the file name it gives.
 3. Entry instruction: for each tool, write the folder path into the standing instructions, using `adapters/generic.md` with the path instead of the repository name.
 
@@ -483,7 +483,7 @@ Chat name to use: EX #2 - first subtask review
 
 Each step is useful on its own. Use one chat per step.
 
-1. Test that every tool can read and edit a file in this repository from every place you work. Add a `test.md`, ask each tool to read it and add a line. Pass: the new line appears in the git history. Delete `test.md` afterwards.
+1. Test that every tool can read and edit a file in this repository from every place you work. Create a page or file called `test` with one line, ask each tool to read it and add a second line. Pass: the second line is there when you open it yourself (in git, also in the history). Delete `test` afterwards.
 2. Fill `START-HERE.md`, `common/policies.md` and `common/organization.md`.
 3. Write `common/about-me.md` by interview.
 4. Fill the assistant's page in `agents/`.

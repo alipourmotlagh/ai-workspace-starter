@@ -6,7 +6,7 @@ Plain text files in a folder, for example `ai-workspace/`, with the same sub-fol
 
 ## How to set it up
 
-1. Create the folder and decide a path you will not move.
+1. Create the folder and decide a path you will not move. Tell your AI the path and whether the folder is backed up or uses git.
 2. Put the pages in it. If your AI cannot create files, it gives you each page in turn and you save it with the file name it gives.
 3. Entry instruction: for each tool, write the folder path into the standing instructions, using `adapters/generic.md` with the path instead of the repository name.
 

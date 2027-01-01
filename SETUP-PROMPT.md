@@ -23,7 +23,7 @@ a) Where should the workspace live? 1) a folder on my computer, 2) Notion, 3) a 
 b) Can you create or edit files or pages directly in this chat? If I am not sure, assume no.
 c) Which AI tools will use the workspace? For example an assistant like you, a coding agent, a local model.
 
-Step 1. After my answers, read the matching page in platforms/ and tell me the limits that matter for my choice. Ask me to confirm or change my choice.
+Step 1. After my answers, read the matching page in platforms/ and tell me the limits that matter for my choice. Ask me for anything that page needs before we start (for example the folder path, the Notion page, or the repository name, and whether a folder is backed up or uses git). Ask me to confirm or change my choice. Where a build step mentions git and my platform has no git, use the platform-neutral check instead.
 
 Step 2. Follow docs/build-order.md. For each step tell me: what we do, what I should see afterwards, and wait.
 - If you can create the files or pages, create them and tell me where they are.

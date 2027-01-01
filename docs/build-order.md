@@ -2,7 +2,7 @@
 
 Each step is useful on its own. Use one chat per step.
 
-1. Test that every tool can read and edit a file in this repository from every place you work. Add a `test.md`, ask each tool to read it and add a line. Pass: the new line appears in the git history. Delete `test.md` afterwards.
+1. Test that every tool can read and edit a file in this repository from every place you work. Create a page or file called `test` with one line, ask each tool to read it and add a second line. Pass: the second line is there when you open it yourself (in git, also in the history). Delete `test` afterwards.
 2. Fill `START-HERE.md`, `common/policies.md` and `common/organization.md`.
 3. Write `common/about-me.md` by interview.
 4. Fill the assistant's page in `agents/`.
