@@ -322,6 +322,8 @@ If the tool has no such place, paste the text as your first message in every cha
 
 A chat assistant cannot usually edit these settings for you. It will ask you to paste the text yourself.
 
+Standing instructions do not grant access. If the workspace is a folder or a private repository, the tool also needs permission to open it, often set per chat or project. Test this with the code word in `tests/README.md`.
+
 === FILE: adapters/claude.md ===
 
 # Entry instruction: Claude
@@ -378,6 +380,7 @@ Plain text files in a folder, for example `ai-workspace/`, with the same sub-fol
 
 ## Limits
 
+- Standing instructions only tell the agent what to read. They do not give the tool permission to open your folder. In many tools that permission is given per chat or per project (for example by starting the chat from, or attaching, that folder). If a fresh chat never asks for access and cannot find the files, give the chat access to the folder first.
 - A tool must be able to read that folder (some desktop apps and coding agents can, many web chats cannot). Where it cannot, paste `START-HERE.md` and the agent's page at the start of the chat.
 - Nothing keeps a history of changes unless you also use git or backups.
 - Phones usually cannot reach the folder.

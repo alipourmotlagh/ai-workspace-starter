@@ -13,3 +13,5 @@ Tool menus change and differ, so this starter does not name exact menus. Look in
 If the tool has no such place, paste the text as your first message in every chat. It works the same way, with one more thing to remember.
 
 A chat assistant cannot usually edit these settings for you. It will ask you to paste the text yourself.
+
+Standing instructions do not grant access. If the workspace is a folder or a private repository, the tool also needs permission to open it, often set per chat or project. Test this with the code word in `tests/README.md`.
